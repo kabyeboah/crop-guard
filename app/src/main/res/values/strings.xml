@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CropGuard AI</string>
+
+    <!-- General -->
+    <string name="common_ok">OK</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_retry">Retry</string>
+    <string name="common_back">Back</string>
+    <string name="common_clearing">Clearing…</string>
+
+    <!-- Splash -->
+    <string name="splash_content_description_logo">CropGuard AI logo</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Detect crop diseases early</string>
+    <string name="onboarding_body_1">Scan your first leaf in under a minute and get confidence-based guidance before disease spreads.</string>
+    <string name="onboarding_title_2">Get treatment guidance</string>
+    <string name="onboarding_body_2">Receive recommended treatments and prevention tips tailored to each disease.</string>
+    <string name="onboarding_title_3">Protect your harvest</string>
+    <string name="onboarding_body_3">Track your scans and monitor field health over time.</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get started</string>
+
+    <!-- Auth -->
+    <string name="auth_login_title">Sign in</string>
+    <string name="auth_register_title">Create account</string>
+    <string name="auth_email_label">Email</string>
+    <string name="auth_password_label">Password</string>
+    <string name="auth_name_label">Full name</string>
+    <string name="auth_phone_label">Phone number</string>
+    <string name="auth_forgot_password">Forgot password?</string>
+    <string name="auth_login_button">Sign in</string>
+    <string name="auth_register_button">Sign up</string>
+    <string name="auth_terms_checkbox">I agree to the terms and privacy policy</string>
+    <string name="auth_password_strength">Password strength</string>
+    <string name="auth_error_invalid_email">Enter a valid email address.</string>
+    <string name="auth_error_required_field">This field is required.</string>
+    <string name="auth_error_password_short">Password must be at least 8 characters.</string>
+    <string name="auth_error_terms_required">You must accept the terms to continue.</string>
+    <string name="auth_no_account">Don\'t have an account?</string>
+    <string name="auth_sign_up">Sign up</string>
+    <string name="auth_has_account">Already have an account?</string>
+    <string name="auth_sign_in">Sign in</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Hello, %1$s</string>
+    <string name="home_user_fallback">User</string>
+    <string name="home_title">Dashboard</string>
+    <string name="home_stats_total">Total scans</string>
+    <string name="home_stats_healthy">Healthy</string>
+    <string name="home_stats_diseased">Diseased</string>
+    <string name="home_stats_warning">Warning</string>
+    <string name="home_scan_cta">Start scan</string>
+    <string name="home_tips_title">Crop care tips</string>
+    <string name="home_recent_scans_title">Recent scans</string>
+    <string name="home_empty_recent_scans">Scan your first crop to detect diseases and build your history here.</string>
+    <string name="home_farm_health_label">Farm health</string>
+    <string name="home_farm_health_value">Based on healthy scans: %1$d%%</string>
+    <string name="home_farm_health_empty">Scan crops to see your farm health score.</string>
+    <string name="home_farm_health_subtitle_good">Good — your recent scans look healthy overall.</string>
+    <string name="home_farm_health_subtitle_attention">Good — %1$d crops need attention</string>
+    <string name="home_seasonal_alert_label">Seasonal alert</string>
+    <string name="home_biometric_subtitle">Confirm your identity to continue</string>
+    <string name="home_greeting_morning">Good morning</string>
+    <string name="home_greeting_afternoon">Good afternoon</string>
+    <string name="home_greeting_evening">Good evening</string>
+    <string name="home_stats_total_label">Total</string>
+    <string name="home_stats_diseased_label">Diseased</string>
+    <string name="home_stats_healthy_label">Healthy</string>
+    <string name="home_stats_empty_title">No scans yet</string>
+    <string name="home_stats_empty_body">Run your first scan to track healthy vs diseased leaves and unlock your farm health score.</string>
+    <string name="home_ai_detection_title">AI detection</string>
+    <string name="home_ai_detection_headline">Scan your crops</string>
+    <string name="home_ai_detection_subtitle">Detect diseases in under 3 seconds</string>
+    <string name="home_ai_open_camera">Open camera</string>
+    <string name="home_recent_scans_header">Recent scans</string>
+    <string name="home_view_all">View all</string>
+    <string name="home_empty_recent_title">No scans yet</string>
+    <string name="home_empty_recent_cta">Scan your first leaf</string>
+    <string name="home_weather_title">Weather near Accra</string>
+    <string name="home_weather_unavailable">Weather unavailable — seasonal tip below still applies.</string>
+    <string name="home_seasonal_title">Season &amp; disease risk</string>
+    <string name="home_week_activity">Scans last 7 days: %1$d</string>
+    <string name="home_disease_breakdown_title">Top issues in your history</string>
+    <string name="home_disease_breakdown_empty">After a few diseased detections, a breakdown by disease name will appear here.</string>
+
+    <!-- Scanner -->
+    <string name="scanner_title">Scanner</string>
+    <string name="scanner_scan_button">Scan leaf</string>
+    <string name="scanner_camera_tab">Camera</string>
+    <string name="scanner_gallery_tab">Gallery</string>
+    <string name="scanner_crop_type_label">Crop type</string>
+    <string name="scanner_permission_camera_rationale">Camera access is required to scan leaves.</string>
+    <string name="scanner_permission_storage_rationale">Storage access is required to select photos from your gallery.</string>
+    <string name="scanner_viewfinder_content_description">Camera viewfinder</string>
+    <string name="scanner_preview_content_description">Selected scan image preview</string>
+    <string name="scanner_header_title">Scan Crop</string>
+    <string name="scanner_header_subtitle">Capture or upload a leaf image</string>
+    <string name="scanner_camera_action">Camera</string>
+    <string name="scanner_upload_action">Upload</string>
+    <string name="scanner_viewfinder_hint_icon">\uD83D\uDCF7</string>
+    <string name="scanner_viewfinder_hint_text">Position leaf within frame</string>
+    <string name="scanner_privacy_icon">\uD83D\uDD12</string>
+    <string name="scanner_privacy_note">Processed locally. Not stored without consent.</string>
+    <string name="scanner_scan_now_action">\uD83D\uDD2C Scan Now</string>
+    <string name="scanner_select_crop">Select crop (optional)</string>
+    <string name="scanner_select_crop_label">Select crop type</string>
+    <string name="scanner_leaf_detected_badge">%1$s leaf detected</string>
+    <string name="scanner_tap_retake">Tap to retake</string>
+    <string name="scanner_scan_quality_title">Scan quality</string>
+    <string name="scanner_quality_lighting">Lighting</string>
+    <string name="scanner_quality_focus">Focus</string>
+    <string name="scanner_quality_coverage">Coverage</string>
+    <string name="scanner_quality_band_good">Good</string>
+    <string name="scanner_quality_band_fair">Fair</string>
+    <string name="scanner_quality_band_partial">Partial</string>
+    <string name="scanner_quality_band_poor">Poor</string>
+    <string name="scanner_tips_better_scans">Tips for better scans</string>
+    <string name="scanner_scan_ai_button">Scan now — AI analysis</string>
+    <string name="crop_maize">Maize</string>
+    <string name="crop_tomato">Tomato</string>
+    <string name="crop_cassava">Cassava</string>
+    <string name="crop_yam">Yam</string>
+    <string name="crop_cocoa">Cocoa</string>
+    <string name="scanner_analyzing">Analyzing image…</string>
+    <string name="scanner_quality_blurry">Image looks blurry. Hold the phone steady and move a little closer.</string>
+    <string name="scanner_quality_dark">Image is too dark. Use better lighting or enable the flash.</string>
+    <string name="scanner_quality_bright">Image is overexposed. Avoid direct glare on the leaf.</string>
+    <string name="scanner_quality_small">Image is too small in the frame. Move closer before scanning.</string>
+    <string name="scanner_model_unavailable">Model unavailable. Please try again.</string>
+    <string name="scanner_classification_failed">Could not analyze this image. Try another photo.</string>
+    <string name="scanner_no_predictions">No predictions returned. Try a clearer photo.</string>
+    <string name="scanner_guest_limit_reached">Guest scan limit reached. Sign in with Google or email to continue.</string>
+    <string name="auth_continue_google">Continue with Google</string>
+    <string name="auth_continue_guest">Continue as guest</string>
+    <string name="default_web_client_id" translatable="false">REPLACE_WITH_WEB_CLIENT_ID.apps.googleusercontent.com</string>
+    <string name="home_email_unverified_banner">Verify your email to sync scans to the cloud.</string>
+    <string name="feature_placeholder_title">Coming soon</string>
+    <string name="feature_outbreak_map_title">Outbreak map</string>
+    <string name="feature_community_title">Community</string>
+    <string name="feature_treatment_title">Treatment tracker</string>
+    <string name="outbreak_empty_title">No outbreak hotspots yet</string>
+    <string name="outbreak_empty_body">Scan diseased crops to surface hotspot trends in your region.</string>
+    <string name="outbreak_map_summary">Recent hotspot signals from your detections.</string>
+    <string name="outbreak_map_hint">Map preview uses geotagged scans when available.</string>
+    <string name="outbreak_case_count">%1$d reports • %2$s risk</string>
+    <string name="community_post_label">Share with the community</string>
+    <string name="community_post_placeholder">Ask a question or share treatment results…</string>
+    <string name="community_post_button">Post update</string>
+    <string name="treatment_empty_title">No active treatment tasks</string>
+    <string name="treatment_empty_body">New diseased or warning scans will appear here as actionable tasks.</string>
+    <string name="settings_section_preview_features">Preview features</string>
+    <string name="result_tts_template">%1$s. Status %2$s.</string>
+
+    <!-- Result -->
+    <string name="result_title">Scan result</string>
+    <string name="result_disease_label">Disease</string>
+    <string name="result_crop_label">Crop</string>
+    <string name="result_severity_label">Severity</string>
+    <string name="result_confidence_label">Confidence</string>
+    <string name="result_tab_treatment">Treatment</string>
+    <string name="result_tab_prevention">Prevention</string>
+    <string name="result_tab_info">Info</string>
+    <string name="result_button_save">Save</string>
+    <string name="result_button_share">Share</string>
+    <string name="result_button_export_pdf">Export report</string>
+    <string name="result_confidence_high">High confidence — this result is reliable for most decisions.</string>
+    <string name="result_confidence_medium">Moderate confidence — rescan with a clearer leaf photo if unsure.</string>
+    <string name="result_confidence_low">Lower confidence — try rescanning with better light and focus.</string>
+    <string name="result_severity_treatment_note">Adjust treatment intensity based on how widespread symptoms are in your field.</string>
+    <string name="result_loading">Loading…</string>
+    <string name="result_not_found">Scan not found</string>
+    <string name="result_back_content">Back</string>
+    <string name="result_image_thumb">Scanned leaf</string>
+    <string name="result_top_predictions">Top predictions</string>
+    <string name="result_low_confidence_banner">Low confidence — rescan with clearer light and a closer leaf photo before acting.</string>
+    <string name="result_rescan">Rescan</string>
+    <string name="result_toast_saved">Report saved to app files</string>
+    <string name="result_toast_save_failed">Unable to save report</string>
+    <string name="result_model_confidence">Model confidence</string>
+    <string name="result_ai_confidence">AI confidence</string>
+    <string name="result_chip_severity">Severity</string>
+    <string name="result_chip_urgency">Urgency</string>
+    <string name="result_chip_spread_risk">Spread risk</string>
+    <string name="result_severity_high">High</string>
+    <string name="result_severity_medium">Medium</string>
+    <string name="result_severity_low">Low</string>
+    <string name="result_severity_unclear">Unclear</string>
+    <string name="result_urgency_unclear">Rescan first</string>
+    <string name="result_urgency_act_now">Act now</string>
+    <string name="result_urgency_monitor">Monitor</string>
+    <string name="result_spread_moderate">Moderate</string>
+    <string name="result_spread_low">Low</string>
+    <string name="result_spread_high">High</string>
+    <string name="result_prediction_top_label">Top prediction</string>
+    <string name="result_prediction_second">2nd: %1$s (%2$.0f%%)</string>
+    <string name="result_recommended_treatment">Recommended treatment</string>
+    <string name="result_prevention_see_more">Prevention</string>
+    <string name="result_save_to_history">Save to history</string>
+    <string name="result_rescan_leaf">Rescan this leaf</string>
+    <string name="result_treatment_fallback">Follow local extension guidance and rescan if symptoms spread.</string>
+
+    <!-- History -->
+    <string name="history_title">Scan history</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_filter_healthy">Healthy</string>
+    <string name="history_filter_diseased">Diseased</string>
+    <string name="history_filter_warning">Warning</string>
+    <string name="history_empty_message">No scans match this filter. Try another filter or scan a crop to add entries.</string>
+    <string name="history_search_hint">Search disease or crop</string>
+    <string name="history_date_all">All dates</string>
+    <string name="history_date_week">Last 7 days</string>
+    <string name="history_date_month">Last 30 days</string>
+    <string name="history_empty_global_title">No scan history yet</string>
+    <string name="history_empty_global_body">Capture a leaf photo to build your timeline and track trends over time.</string>
+    <string name="history_trend_title">Activity (last 7 days)</string>
+    <string name="history_total_scans_subtitle">%1$d total scans</string>
+    <string name="history_date_this_week">This week</string>
+    <string name="history_meta_confidence">%1$s · %2$s · %3$.0f%% confidence</string>
+    <string name="history_today">Today</string>
+    <string name="history_yesterday">Yesterday</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_stats_summary">Stats summary</string>
+    <string name="profile_toggle_alerts">Alerts</string>
+    <string name="profile_toggle_offline_mode">Offline mode</string>
+    <string name="profile_toggle_quality">High quality scans</string>
+    <string name="profile_data_privacy">Data privacy</string>
+    <string name="profile_sign_out">Sign out</string>
+    <string name="profile_farm_label">Farm</string>
+    <string name="profile_pro_farmer">Pro Farmer</string>
+    <string name="profile_pro_farmer_details">Pro Farmer highlights your commitment to digital crop health. Coming soon: export packs, priority tips, and multi-farm views.</string>
+    <string name="profile_disease_library">Disease library</string>
+    <string name="profile_lifetime_stats">Lifetime on this device</string>
+    <string name="profile_pro_farmer_badge_subtitle">Unlimited scans + alerts</string>
+    <string name="profile_stat_scans">Scans</string>
+    <string name="profile_stat_health_score">Health score</string>
+    <string name="profile_stat_diseases_caught">Diseases caught</string>
+    <string name="profile_location_crops_line">%1$s · %2$s</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_model_version">Model version</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_dark_mode">Dark mode</string>
+    <string name="settings_biometric_unlock">Unlock with biometrics</string>
+    <string name="settings_clear_cache">Clear cache</string>
+    <string name="settings_section_notifications">NOTIFICATIONS</string>
+    <string name="settings_section_app">APP</string>
+    <string name="settings_section_ai_model">AI MODEL</string>
+    <string name="settings_footer_version_build">%1$s %2$s • Build %3$d</string>
+    <string name="settings_notification_frequency">Alert frequency (hours)</string>
+    <string name="settings_font_scale">Text size</string>
+    <string name="settings_high_contrast">High contrast</string>
+    <string name="settings_scan_sound">Scan complete sound</string>
+    <string name="settings_scan_haptic">Scan haptic feedback</string>
+    <string name="settings_section_accessibility">ACCESSIBILITY</string>
+
+    <!-- Edit profile -->
+    <string name="edit_profile_title">Edit profile</string>
+    <string name="edit_profile_subtitle">Keep your farmer identity and farm details up to date for better crop alerts.</string>
+    <string name="edit_profile_farmer_name">Farmer name</string>
+    <string name="edit_profile_contact_phone">Contact phone</string>
+    <string name="edit_profile_account_email">Account email</string>
+    <string name="edit_profile_email_read_only">Email is managed in account settings</string>
+    <string name="edit_profile_farm_name">Farm name</string>
+    <string name="edit_profile_farm_location">Farm location / district</string>
+    <string name="edit_profile_crops_grown">Crops I grow</string>
+    <string name="edit_profile_add_crop">Add crop</string>
+    <string name="edit_profile_new_crop_hint">Crop name</string>
+    <string name="edit_profile_placeholder_name">e.g. Kwame Asante</string>
+    <string name="edit_profile_placeholder_phone">e.g. +233 …</string>
+    <string name="edit_profile_placeholder_farm">e.g. Asante Fields</string>
+    <string name="edit_profile_placeholder_location">e.g. Ejura, Ashanti</string>
+    <string name="edit_profile_placeholder_crops">Maize, Tomato, Cassava</string>
+    <string name="edit_profile_change_photo">Change photo</string>
+    <string name="edit_profile_save">Save</string>
+
+    <!-- Disease library -->
+    <string name="disease_library_title">Disease library</string>
+    <string name="disease_library_subtitle">Common names by crop — always confirm with a scan.</string>
+
+    <!-- Forgot password -->
+    <string name="forgot_password_title">Reset password</string>
+    <string name="forgot_password_email_step">Enter your email to receive a code.</string>
+    <string name="forgot_password_otp_step">Enter the code sent to your email.</string>
+    <string name="forgot_password_reset_step">Create a new password.</string>
+    <string name="forgot_password_send_code">Send code</string>
+    <string name="forgot_password_verify_code">Verify code</string>
+    <string name="forgot_password_reset_button">Reset password</string>
+
+    <!-- Errors and status -->
+    <string name="error_network_generic">Unable to connect. Check your internet connection.</string>
+    <string name="error_permission_denied_camera">Camera permission was denied.</string>
+    <string name="error_permission_denied_storage">Storage permission was denied.</string>
+    <string name="error_model_inference">There was a problem running the disease detection model.</string>
+    <string name="error_unexpected">Something went wrong. Please try again.</string>
+
+    <!-- Offline -->
+    <string name="offline_banner_message">You are offline. Some features may be limited.</string>
+
+    <!-- Accessibility -->
+    <string name="accessibility_back_button">Navigate back</string>
+    <string name="accessibility_scan_item">Scan item</string>
+    <string name="accessibility_profile_avatar">Profile photo</string>
+    <string name="bottom_nav_home">Home</string>
+    <string name="bottom_nav_history">History</string>
+    <string name="bottom_nav_profile">Profile</string>
+    <string name="bottom_nav_scan">Scan</string>
+</resources>
+

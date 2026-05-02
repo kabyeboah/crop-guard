@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pin digests: see docs/CERT_PIN_ROTATION.md. Do not add fake SHA-256 pins. -->
+<!--
+  Production: add <pin-set> with real SHA-256 SPKI digests under domain-config for each API host.
+  Example:
+  <domain-config>
+    <domain includeSubdomains="true">api.yourdomain.com</domain>
+    <pin-set expiration="2027-12-31">
+      <pin digest="SHA-256">BASE64_PRIMARY</pin>
+      <pin digest="SHA-256">BASE64_BACKUP</pin>
+    </pin-set>
+  </domain-config>
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">api.cropguard.example</domain>
+    </domain-config>
+</network-security-config>
+

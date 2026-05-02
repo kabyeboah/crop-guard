@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cg_primary">#2D6A1F</color>
+    <color name="cg_primary_dark">#1A3D0A</color>
+    <color name="cg_healthy">#639922</color>
+    <color name="cg_healthy_bg">#F0F9EB</color>
+    <color name="cg_disease">#E24B4A</color>
+    <color name="cg_disease_bg">#FFF0F0</color>
+    <color name="cg_warning">#EF9F27</color>
+    <color name="cg_warning_bg">#FDF5E4</color>
+    <color name="cg_background">#FFFFFF</color>
+    <color name="cg_surface">#FFFFFF</color>
+    <color name="cg_surface_secondary">#F5F5F5</color>
+    <color name="cg_on_background">#212121</color>
+    <color name="cg_muted">#757575</color>
+</resources>
+
+

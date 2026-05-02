@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CropGuard AI</string>
+    <string name="home_greeting">Hɛlo, %1$s</string>
+    <string name="home_user_fallback">Ɔdefo</string>
+    <string name="scanner_header_title">Hwe nhaban</string>
+    <string name="scanner_header_subtitle">Fa camera anaa photo a wode bɛhwe yareɛ</string>
+    <string name="scanner_scan_now_action">Hwe seisei ara</string>
+    <string name="common_ok">YOO</string>
+    <string name="common_back">San kɔ</string>
+    <string name="settings_title">Nhyehyɛe</string>
+    <string name="history_title">Bere a atwam</string>
+    <string name="profile_title">Ho nhoma</string>
+</resources>
